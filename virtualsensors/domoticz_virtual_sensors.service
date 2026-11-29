@@ -3,8 +3,8 @@
       After=network.target
 [Service]
       User=pi
-      ExecStart=/usr/bin/python /home/pi/domoticzapps/virtualsensors/domoticz_virtual_sensors.py
-      WorkingDirectory=/home/pi/domoticzapps/virtualsensors
+      ExecStart=/usr/bin/python /home/pi/4domoticz/virtualsensors/domoticz_virtual_sensors.py
+      WorkingDirectory=/home/pi/4domoticz/virtualsensors
       Restart=on-failure
       RestartSec=60
 [Install]
