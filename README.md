@@ -22,7 +22,7 @@ Temperature, Humidity, Pressure sensors
 [BME280,DHT22] → [Pico W] → WiFi → [Redis] → [domoticz_virtual_sensors.py] → [Domoticz]
 
 Water Counter
-[Hall Sensor] → [GPIO Raspbery Pi input] → [water_couter.service.py] → [Domoticz]
+[Hall Sensor] → [GPIO Raspbery Pi input] → [water_counter.service.py] → [Domoticz]
                                             
 ```
 
@@ -38,8 +38,8 @@ Based on the current project layout:
 │   ├── domoticz_virtual_sensors.service
 │   └── ...
 ├── water-couter/
-    ├── water_couter.service.py
-    ├── water_couter.service
+    ├── water_counter.service.py
+    ├── water_counter.service
     └── ...
 
 ```
@@ -118,14 +118,14 @@ For the water meter:
 ```bash
 sudo cp water-couter/water_couter.service /etc/systemd/system/
 sudo systemctl daemon-reload
-sudo systemctl enable water_couter.service
-sudo systemctl start water_couter.service
+sudo systemctl enable water_counter.service
+sudo systemctl start water_counter.service
 ```
 
 ### Checking status  
 ```bash
 systemctl status domoticz_virtual_sensors.service
-systemctl status water_couter.service
+systemctl status water_counter.service
 ```
 
 ---
@@ -159,7 +159,7 @@ python virtualsensors/main.py
 
 ### watermeter
 ```bash
-sudo python water-couter/main.py
+sudo python water-counter/main.py
 ```
 
 ---
