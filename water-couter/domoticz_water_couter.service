@@ -6,8 +6,8 @@ After=domoticz.service
 [Service]
 Environment=PYTHONUNBUFFERED=1
 User=pi
-WorkingDirectory=/home/pi/4domoticz/counter
-ExecStart=/usr/bin/python /home/pi/4domoticz/counter/domoticz_water_counter.py
+WorkingDirectory=/home/pi/4domoticz/water-counter
+ExecStart=/usr/bin/python /home/pi/4domoticz/water-counter/domoticz_water_counter.py
 Restart=on-failure
 RestartSec=60
 
